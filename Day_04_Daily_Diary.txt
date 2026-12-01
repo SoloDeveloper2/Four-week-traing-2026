@@ -1,0 +1,15 @@
+Day             : Day 04 of 30
+Date            : 25-06-2026 (Thursday)
+Module          : Module 1: Linux Operating System
+Topic Covered   : Text Processing, Pipes, Redirection & File Searching
+
+1. SUMMARY OF WORK / THEORY STUDIED:
+Covered standard input/output streams, command chaining with pipes (|), and output redirection (>, >>). Learned how security analysts filter large datasets and search across filesystems for specific patterns, permissions, or ownership attributes.
+
+2. PRACTICAL / LAB WORK PERFORMED:
+- Used grep with regular expressions to search text patterns inside system files.
+- Used find to locate files by name, file type, owner, and permission bits.
+- Combined commands using pipes (e.g., ps aux | grep python) to filter running processes.
+
+3. LEARNING OUTCOME:
+Developed efficient command-line text filtering and file searching skills.

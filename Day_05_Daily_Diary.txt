@@ -1,0 +1,15 @@
+Day             : Day 05 of 30
+Date            : 26-06-2026 (Friday)
+Module          : Module 1: Linux Operating System
+Topic Covered   : Process Management & System Services
+
+1. SUMMARY OF WORK / THEORY STUDIED:
+Studied how Linux manages running programs (processes), Process IDs (PIDs), parent-child relationships, and background jobs. Learned how signals (SIGTERM vs. SIGKILL) control processes and how background daemons/services are managed using systemctl.
+
+2. PRACTICAL / LAB WORK PERFORMED:
+- Monitored active processes and resource usage using ps, top, and htop.
+- Practiced running tasks in the background (&), listing jobs, and terminating processes with kill.
+- Checked service statuses using systemctl status.
+
+3. LEARNING OUTCOME:
+Learned to monitor system activity, detect anomalous resource usage, and manage services cleanly.

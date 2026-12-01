@@ -1,0 +1,14 @@
+Day             : Day 11 of 30
+Date            : 06-07-2026 (Monday)
+Module          : Module 2: Python Programming for Security
+Topic Covered   : Modular Programming, File Handling & JSON
+
+1. SUMMARY OF WORK / THEORY STUDIED:
+Learned how to structure Python code into reusable functions and modules. Covered reading and writing structured data using Python's built-in json module, which is standard for security scan reports and APIs.
+
+2. PRACTICAL / LAB WORK PERFORMED:
+- Built modular helper functions for validating input strings.
+- Practiced serializing and deserializing scan result dictionaries to and from JSON files.
+
+3. LEARNING OUTCOME:
+Learned to write clean, modular Python code and export structured JSON data.

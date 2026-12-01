@@ -1,0 +1,14 @@
+Day             : Day 14 of 30
+Date            : 09-07-2026 (Thursday)
+Module          : Module 2: Python Programming for Security
+Topic Covered   : HTTP Requests & Security Libraries (requests, hashlib, ssl)
+
+1. SUMMARY OF WORK / THEORY STUDIED:
+Introduced to key Python security libraries: requests for making HTTP/HTTPS client calls, hashlib for cryptographic hashing, and ssl/socket for inspecting TLS connections.
+
+2. PRACTICAL / LAB WORK PERFORMED:
+- Sent HTTP GET requests using the requests library and inspected response status codes and headers.
+- Computed SHA-256 digests using hashlib.sha256().
+
+3. LEARNING OUTCOME:
+Learned to programmatically interact with web servers and inspect HTTP responses in Python.

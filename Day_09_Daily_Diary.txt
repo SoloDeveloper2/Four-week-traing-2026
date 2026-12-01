@@ -1,0 +1,15 @@
+Day             : Day 09 of 30
+Date            : 02-07-2026 (Thursday)
+Module          : Module 1: Linux Operating System
+Topic Covered   : Defence-in-Depth & Host Security Hardening
+====================================================================
+
+1. SUMMARY OF WORK / THEORY STUDIED:
+Reviewed core security design principles: Defence in Depth, Fail-Safe Defaults, Separation of Duties, Economy of Mechanism, and Continuous Improvement. Connected Linux host-level controls (patching, permissions, logging) to broader layered security architectures.
+
+2. PRACTICAL / LAB WORK PERFORMED:
+- Audited user accounts, group memberships, and world-writable directories (/tmp) on the lab machine.
+- Practiced securing sensitive configuration files with strict chmod rules.
+
+3. LEARNING OUTCOME:
+Completed the Linux module with a comprehensive host-hardening lab exercise.

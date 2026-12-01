@@ -1,0 +1,14 @@
+Day             : Day 08 of 30
+Date            : 01-07-2026 (Wednesday)
+Module          : Module 1: Linux Operating System
+Topic Covered   : System Log Analysis & Security Monitoring
+
+1. SUMMARY OF WORK / THEORY STUDIED:
+Explored Linux logging mechanisms in /var/log (including auth.log and syslog) and systemd logs via journalctl. Discussed the role of logs in incident response, auditing authentication attempts, and maintaining accountability.
+
+2. PRACTICAL / LAB WORK PERFORMED:
+- Monitored live log entries using tail -f.
+- Filtered authentication logs with grep 'Failed password' to identify simulated brute-force login attempts.
+
+3. LEARNING OUTCOME:
+Understood how to inspect system and authentication logs for security auditing.

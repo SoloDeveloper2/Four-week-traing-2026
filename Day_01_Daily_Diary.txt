@@ -1,0 +1,15 @@
+Day             : Day 01 of 30
+Date            : 22-06-2026 (Monday)
+Module          : Module 1: Introduction to Cyber Security & Linux
+Topic Covered   : Cyber Security Fundamentals, CIA Triad & Introduction to Linux OS
+
+1. SUMMARY OF WORK / THEORY STUDIED:
+Attended the orientation session at Techcadd Computer Education, Ludhiana. Discussed the core pillars of information security—Confidentiality, Integrity, and Availability (CIA Triad)—along with common cyber threats such as phishing, malware, ransomware, XSS, and SQL injection. Introduced to the Linux operating system architecture, its open-source ecosystem (Ubuntu/Kali Linux), and why command-line proficiency is essential for security operations.
+
+2. PRACTICAL / LAB WORK PERFORMED:
+- Set up the Linux terminal environment.
+- Explored basic shell navigation commands: pwd, cd, ls, ls -l, ls -a, and whoami.
+- Verified system details using uname -a and practiced reading command manuals with man.
+
+3. LEARNING OUTCOME:
+Understood the foundational principles of cyber security and gained familiarity with the Linux shell interface.

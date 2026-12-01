@@ -1,0 +1,14 @@
+Day             : Day 19 of 30
+Date            : 16-07-2026 (Thursday)
+Module          : Module 3: Cryptography
+Topic Covered   : Digital Signatures, X.509 Certificates & Public Key Infrastructure (PKI)
+
+1. SUMMARY OF WORK / THEORY STUDIED:
+Explored how digital signatures verify sender authenticity and data integrity. Examined the X.509 digital certificate standard (subject, issuer, validity period, public key, signature algorithm) and how Certificate Authorities (CAs) form a chain of trust.
+
+2. PRACTICAL / LAB WORK PERFORMED:
+- Inspected live website X.509 certificates using Chrome Developer Tools and OpenSSL s_client.
+- Identified common certificate flaws: expiration, domain mismatch, and untrusted/self-signed issuers.
+
+3. LEARNING OUTCOME:
+Learned how PKI establishes trust on the web and how to validate X.509 certificate fields.

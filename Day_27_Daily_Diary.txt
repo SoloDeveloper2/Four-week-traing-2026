@@ -1,0 +1,14 @@
+Day             : Day 27 of 30
+Date            : 28-07-2026 (Tuesday)
+Module          : Module 5: Revision & Project Development
+Topic Covered   : Developing TLS Certificate & Eight HTTP Security Header Evaluators
+
+1. SUMMARY OF WORK / THEORY STUDIED:
+Integrated the TLS certificate verification check and built individual evaluation functions for all eight HTTP security headers: Content-Security-Policy, Strict-Transport-Security, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy, COOP, and CORP.
+
+2. PRACTICAL / LAB WORK PERFORMED:
+- Coded header evaluators to classify each header as Pass, Warning (e.g., CSP with unsafe-inline/unsafe-eval or HSTS max-age < 180 days), or Fail.
+- Added passive inspection for insecure Set-Cookie flags (missing Secure, HttpOnly, SameSite) and information-leaking Server/X-Powered-By banners.
+
+3. LEARNING OUTCOME:
+Completed the full passive inspection logic of scanner.py.

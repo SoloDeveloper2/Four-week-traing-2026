@@ -1,0 +1,14 @@
+Day             : Day 16 of 30
+Date            : 13-07-2026 (Monday)
+Module          : Module 3: Cryptography
+Topic Covered   : Introduction to Cryptography & Symmetric Key Encryption
+
+1. SUMMARY OF WORK / THEORY STUDIED:
+Studied cryptographic goals: confidentiality, integrity, authentication, and non-repudiation. Examined symmetric encryption algorithms (AES-128/192/256 vs. deprecated DES), block ciphers, and the key distribution challenge.
+
+2. PRACTICAL / LAB WORK PERFORMED:
+- Compared symmetric encryption speeds and key sizes.
+- Practiced encrypting and decrypting sample plaintext messages using standard cryptographic utilities.
+
+3. LEARNING OUTCOME:
+Understood symmetric key cryptography and why AES is the modern industry standard.

@@ -1,0 +1,15 @@
+Day             : Day 17 of 30
+Date            : 14-07-2026 (Tuesday)
+Module          : Module 3: Cryptography
+Topic Covered   : Asymmetric Key Cryptography (RSA & ECC)
+
+
+1. SUMMARY OF WORK / THEORY STUDIED:
+Learned public-key cryptography concepts where a public key encrypts data and a mathematically linked private key decrypts it. Compared RSA and Elliptic Curve Cryptography (ECC) with symmetric algorithms in terms of performance and use cases (key exchange and digital signatures).
+
+2. PRACTICAL / LAB WORK PERFORMED:
+- Generated RSA public/private key pairs on Linux using OpenSSL.
+- Tested encrypting data with a public key and decrypting with the corresponding private key.
+
+3. LEARNING OUTCOME:
+Understood how asymmetric cryptography solves the key distribution problem.

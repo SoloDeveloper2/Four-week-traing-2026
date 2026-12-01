@@ -1,0 +1,15 @@
+Day             : Day 10 of 30
+Date            : 03-07-2026 (Friday)
+Module          : Module 2: Python Programming for Security
+Topic Covered   : Python Core Syntax, Data Structures & Control Flow
+====================================================================
+
+1. SUMMARY OF WORK / THEORY STUDIED:
+Transitioned to Python 3 programming, focusing on its readability and extensive ecosystem for security automation. Reviewed core data types (integers, strings, lists, tuples, dictionaries), conditional branching, and loops.
+
+2. PRACTICAL / LAB WORK PERFORMED:
+- Set up Visual Studio Code alongside the Linux terminal.
+- Wrote Python scripts to parse lists of IP addresses, ports, and HTTP status codes using dictionaries and loops.
+
+3. LEARNING OUTCOME:
+Established strong Python fundamentals tailored to structured data handling.

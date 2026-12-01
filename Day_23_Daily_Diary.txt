@@ -1,0 +1,14 @@
+Day             : Day 23 of 30
+Date            : 22-07-2026 (Wednesday)
+Module          : Module 4: Computer Networking
+Topic Covered   : TCP, UDP, DNS Resolution & HTTP/HTTPS Protocols
+
+1. SUMMARY OF WORK / THEORY STUDIED:
+Compared reliable connection-oriented TCP (three-way handshake: SYN, SYN-ACK, ACK) with connectionless UDP. Studied DNS resolution chains (Root, TLD, Authoritative servers; A, AAAA, CNAME, MX records) and HTTP request/response structures, status code classes (1xx-5xx), and redirect handling (301/302).
+
+2. PRACTICAL / LAB WORK PERFORMED:
+- Queried DNS records using dig/nslookup and Python's socket.getaddrinfo() to resolve all IP addresses of a domain.
+- Inspected raw HTTP request and response headers using curl -I and Chrome DevTools.
+
+3. LEARNING OUTCOME:
+Mastered DNS resolution mechanics and HTTP header inspection.

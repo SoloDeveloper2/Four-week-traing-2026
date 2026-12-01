@@ -1,0 +1,14 @@
+Day             : Day 12 of 30
+Date            : 07-07-2026 (Tuesday)
+Module          : Module 2: Python Programming for Security
+Topic Covered   : Exception Handling in Network Programs
+
+1. SUMMARY OF WORK / THEORY STUDIED:
+Studied robust error handling using try-except blocks. Emphasized why network programs must gracefully handle DNS failures (socket.gaierror), timeouts (socket.timeout), and OS connection errors without exposing stack traces.
+
+2. PRACTICAL / LAB WORK PERFORMED:
+- Wrote a Python connectivity checker using socket.create_connection() with timeout controls.
+- Implemented targeted exception handlers to return user-friendly error messages for unreachable hosts.
+
+3. LEARNING OUTCOME:
+Mastered defensive exception handling for unreliable network operations.

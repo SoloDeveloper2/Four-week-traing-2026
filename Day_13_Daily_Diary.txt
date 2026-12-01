@@ -1,0 +1,14 @@
+Day             : Day 13 of 30
+Date            : 08-07-2026 (Wednesday)
+Module          : Module 2: Python Programming for Security
+Topic Covered   : Regular Expressions & IP Address Validation Libraries
+
+1. SUMMARY OF WORK / THEORY STUDIED:
+Explored Python's re module for pattern matching in HTTP headers (such as extracting HSTS max-age directives) and the ipaddress module for parsing IPv4/IPv6 networks.
+
+2. PRACTICAL / LAB WORK PERFORMED:
+- Wrote regex patterns with re.search() to extract numerical values from header strings.
+- Tested ipaddress.ip_address().is_global to distinguish public IPs from private/loopback ranges.
+
+3. LEARNING OUTCOME:
+Gained practical skills in regex header parsing and programmatic IP validation.

@@ -1,0 +1,15 @@
+Day             : Day 03 of 30
+Date            : 24-06-2026 (Wednesday)
+Module          : Module 1: Linux Operating System
+Topic Covered   : Users, Groups, File Permissions & Principle of Least Privilege
+
+1. SUMMARY OF WORK / THEORY STUDIED:
+Learned how Linux enforces access control through user ownership, group ownership, and read (r), write (w), and execute (x) permissions. Discussed the security principle of Least Privilege, privilege escalation via sudo, and how user account credentials and password hashes are stored in /etc/passwd and /etc/shadow.
+
+2. PRACTICAL / LAB WORK PERFORMED:
+- Modified file permissions using both symbolic and octal notation (e.g., chmod 754, chmod +x).
+- Practiced changing file ownership with chown and chgrp.
+- Verified restricted read access on /etc/shadow with and without sudo.
+
+3. LEARNING OUTCOME:
+Mastered Linux permission management and understood how least privilege protects sensitive system files.

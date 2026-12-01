@@ -1,0 +1,14 @@
+Day             : Day 26 of 30
+Date            : 27-07-2026 (Monday)
+Module          : Module 5: Revision & Project Development
+Topic Covered   : Project Architecture, Requirements Analysis & SSRF Guard Implementation
+
+1. SUMMARY OF WORK / THEORY STUDIED:
+Revised all four training modules and began building the capstone project: 'Website Security Audit', a passive web security scanner built with Python and Flask. Defined functional and non-functional requirements and designed the modular architecture separating the Flask web layer (app.py) from the scanning engine (scanner.py).
+
+2. PRACTICAL / LAB WORK PERFORMED:
+- Implemented normalize_url() to sanitize inputs and enforce http:// or https:// schemes.
+- Implemented assert_public() using socket.getaddrinfo() and ipaddress.is_global to block private, loopback, and link-local addresses across every redirect hop (max 5 redirects).
+
+3. LEARNING OUTCOME:
+Completed the core URL validation and SSRF protection module using fail-safe defaults.

@@ -1,0 +1,14 @@
+Day             : Day 24 of 30
+Date            : 23-07-2026 (Thursday)
+Module          : Module 4: Computer Networking
+Topic Covered   : Network Security Devices & Common Network Threats
+
+1. SUMMARY OF WORK / THEORY STUDIED:
+Reviewed perimeter and network defences including packet-filtering firewalls, Intrusion Detection/Prevention Systems (IDS/IPS), and VPN encrypted tunnels. Analyzed network threats such as packet sniffing, Man-in-the-Middle (MITM) attacks, port scanning, and DDoS.
+
+2. PRACTICAL / LAB WORK PERFORMED:
+- Simulated HTTP vs. HTTPS traffic inspection to observe plaintext exposure versus TLS encryption.
+- Configured basic firewall rules and verified allowed/blocked ports.
+
+3. LEARNING OUTCOME:
+Understood how network defences and TLS mitigate sniffing and MITM attacks.

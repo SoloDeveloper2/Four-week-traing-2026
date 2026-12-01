@@ -1,0 +1,14 @@
+Day             : Day 21 of 30
+Date            : 20-07-2026 (Monday)
+Module          : Module 4: Computer Networking
+Topic Covered   : OSI and TCP/IP Network Models & Layer-Specific Attacks
+
+1. SUMMARY OF WORK / THEORY STUDIED:
+Studied the 7-layer OSI reference model and the 4-layer TCP/IP model. Mapped common network attacks to their respective layers: ARP spoofing (Data Link), IP spoofing (Network), SYN flooding (Transport), and XSS (Application).
+
+2. PRACTICAL / LAB WORK PERFORMED:
+- Analyzed packet encapsulation across network layers.
+- Mapped out defence controls corresponding to each layer of the TCP/IP stack.
+
+3. LEARNING OUTCOME:
+Gained a structured understanding of layered network communication and attack surfaces.

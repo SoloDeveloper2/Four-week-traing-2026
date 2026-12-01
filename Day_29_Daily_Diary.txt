@@ -1,0 +1,14 @@
+Day             : Day 29 of 30
+Date            : 30-07-2026 (Thursday)
+Module          : Module 5: Revision & Project Development
+Topic Covered   : Controlled Testing on Local Server & Public Website Demonstration
+
+1. SUMMARY OF WORK / THEORY STUDIED:
+Conducted comprehensive functional and security testing of the Website Security Audit tool against a controlled local test server and an ordinary public homepage (internshala.com) in accordance with ethical guidelines and the IT Act, 2000.
+
+2. PRACTICAL / LAB WORK PERFORMED:
+- Verified all 7 test cases: empty input rejection, ftp:// rejection, localhost/127.0.0.1/::1 and 169.254.169.254 SSRF blocking, non-existent domain handling, local weak server scoring (38/100, Grade F), and rate-limit enforcement (HTTP 429).
+- Executed a passive scan on internshala.com, obtaining a score of 74/100 (Grade C) and accurately identifying a CSP warning and three missing headers.
+
+3. LEARNING OUTCOME:
+Validated the accuracy, stability, and safety controls of the finished application.

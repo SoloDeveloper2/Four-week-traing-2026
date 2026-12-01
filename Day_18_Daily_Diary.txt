@@ -1,0 +1,14 @@
+Day             : Day 18 of 30
+Date            : 15-07-2026 (Wednesday)
+Module          : Module 3: Cryptography
+Topic Covered   : Cryptographic Hash Functions & Salted Password Storage
+
+1. SUMMARY OF WORK / THEORY STUDIED:
+Studied one-way hash functions, collision resistance, the avalanche effect, and why MD5 and SHA-1 are broken compared to SHA-256. Learned how random salts and slow key-derivation functions (PBKDF2, bcrypt, Argon2) defeat rainbow table and brute-force attacks.
+
+2. PRACTICAL / LAB WORK PERFORMED:
+- Generated random 16-byte salts with os.urandom(16) in Python.
+- Derived secure password hashes using hashlib.pbkdf2_hmac('sha256', ...) with 600,000 iterations.
+
+3. LEARNING OUTCOME:
+Mastered secure password hashing techniques and cryptographic integrity verification.

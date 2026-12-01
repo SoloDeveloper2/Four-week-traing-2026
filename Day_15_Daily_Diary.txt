@@ -1,0 +1,15 @@
+Day             : Day 15 of 30
+Date            : 10-07-2026 (Friday)
+Module          : Module 2: Python Programming for Security
+Topic Covered   : Web Application Development with Flask & Jinja2
+====================================================================
+
+1. SUMMARY OF WORK / THEORY STUDIED:
+Learned the fundamentals of the Flask micro-framework, routing (@app.route), handling form inputs via request, and rendering HTML templates with Jinja2. Studied Jinja2 automatic HTML escaping as a built-in defence against Cross-Site Scripting (XSS) and the after_request hook for injecting security headers.
+
+2. PRACTICAL / LAB WORK PERFORMED:
+- Created a basic Flask web application with index and result routes.
+- Configured an @app.after_request hook to attach protective HTTP response headers automatically.
+
+3. LEARNING OUTCOME:
+Built a functional Flask web skeleton capable of rendering dynamic templates securely.

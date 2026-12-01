@@ -1,0 +1,14 @@
+Day             : Day 28 of 30
+Date            : 29-07-2026 (Wednesday)
+Module          : Module 5: Revision & Project Development
+Topic Covered   : Weighted Scoring Model, Flask Routes, Rate Limiting & UI Templates
+
+1. SUMMARY OF WORK / THEORY STUDIED:
+Implemented the 100-point weighted scoring model (81 points across headers, 19 points across HTTPS and TLS certificate checks) and letter grading scale (A to F). Built the Flask routes (/, /scan, /api/scan), rate limiting (10 scans/minute returning HTTP 429), and Jinja2 HTML/CSS/JS templates.
+
+2. PRACTICAL / LAB WORK PERFORMED:
+- Styled the home and report interfaces with a navy, ivory, and antique gold theme, grade seal, and plain-English fix recommendations.
+- Added JSON export and print-to-PDF support, and hardened the app itself with security headers and debug mode disabled.
+
+3. LEARNING OUTCOME:
+Assembled the complete Website Security Audit web application and REST API.

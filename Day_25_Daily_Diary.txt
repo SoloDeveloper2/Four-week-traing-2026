@@ -1,0 +1,14 @@
+Day             : Day 25 of 30
+Date            : 24-07-2026 (Friday)
+Module          : Module 4: Computer Networking & Web Security
+Topic Covered   : OWASP Web Vulnerabilities, Security Headers & SSRF Prevention
+
+1. SUMMARY OF WORK / THEORY STUDIED:
+Studied the browser Same-Origin Policy and major web weaknesses: Cross-Site Scripting (XSS), Clickjacking, Cross-Site Request Forgery (CSRF), and Server-Side Request Forgery (SSRF). Examined eight protective HTTP headers (CSP, HSTS, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy, COOP, CORP) and secure cookie flags (Secure, HttpOnly, SameSite).
+
+2. PRACTICAL / LAB WORK PERFORMED:
+- Audited HTTP security headers and Set-Cookie attributes on sample web pages using browser DevTools.
+- Designed SSRF validation rules to block requests targeting private IPs and 169.254.169.254.
+
+3. LEARNING OUTCOME:
+Connected networking, cryptography, and browser security into the blueprint for the final project.

@@ -1,0 +1,14 @@
+Day             : Day 07 of 30
+Date            : 30-06-2026 (Tuesday)
+Module          : Module 1: Linux Operating System
+Topic Covered   : Bash Shell Scripting Basics
+
+1. SUMMARY OF WORK / THEORY STUDIED:
+Introduced to automating repetitive administrative and security tasks using Bash shell scripts. Covered shebang headers (#!/bin/bash), variables, command substitution, conditional statements, and loops.
+
+2. PRACTICAL / LAB WORK PERFORMED:
+- Wrote and executed a dated directory backup script using tar -czf and $(date +%F).
+- Set executable permissions with chmod +x and tested script error handling.
+
+3. LEARNING OUTCOME:
+Automated routine file backup and system check tasks using Bash scripts.

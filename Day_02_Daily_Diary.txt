@@ -1,0 +1,14 @@
+Day             : Day 02 of 30
+Date            : 23-06-2026 (Tuesday)
+Module          : Module 1: Linux Operating System
+Topic Covered   : Linux Filesystem Hierarchy Standard (FHS) & File 
+
+1. SUMMARY OF WORK / THEORY STUDIED:
+Studied the single-tree Linux directory structure rooted at (/). Examined critical system directories including /bin, /etc, /home, /var, /usr, /tmp, /dev, and /root, focusing on how configuration files (/etc) and system logs (/var/log) are organized.
+
+2. PRACTICAL / LAB WORK PERFORMED:
+- Created, copied, moved, renamed, and removed files and directories using mkdir, touch, cp, mv, rm, and cat.
+- Inspected system configuration files in /etc (such as /etc/passwd and /etc/hosts) using less, head, and tail.
+
+3. LEARNING OUTCOME:
+Gained confidence navigating the Linux filesystem hierarchy and managing files via CLI.

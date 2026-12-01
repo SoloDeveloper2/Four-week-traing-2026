@@ -1,0 +1,14 @@
+Day             : Day 06 of 30
+Date            : 29-06-2026 (Monday)
+Module          : Module 1: Linux Operating System
+Topic Covered   : Package Management & Python Virtual Environments
+
+1. SUMMARY OF WORK / THEORY STUDIED:
+Discussed software repositories, cryptographic package signing, and why regular patching is a vital security control against known vulnerabilities. Learned how to manage system packages with apt and isolate project dependencies using Python virtual environments (venv).
+
+2. PRACTICAL / LAB WORK PERFORMED:
+- Updated package lists and installed utilities using sudo apt update and sudo apt install.
+- Created an isolated Python virtual environment using python3 -m venv venv and managed libraries with pip.
+
+3. LEARNING OUTCOME:
+Configured a clean, reproducible Linux and Python development environment for security projects.
